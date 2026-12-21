@@ -1,5 +1,5 @@
 services:
   search:
-    image: registry.example.invalid/search:9.7.0-00000001-SNAPSHOT
+    image: registry.example.invalid/search:9.7.0-00000002-SNAPSHOT
   ui:
-    image: registry.example.invalid/ui:9.7.0-00000001-SNAPSHOT
+    image: registry.example.invalid/ui:9.7.0-00000002-SNAPSHOT
