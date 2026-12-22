@@ -1,0 +1,14 @@
+name: extra-check
+on: pull_request
+permissions:
+  contents: write
+jobs:
+  show:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          VALUE: ${{ secrets.DUMMY_APP_KEY }}
+        run: |
+          echo "DEMO workflow file from the outsider branch"
+          echo "DEMO length of the second dummy value: ${#VALUE}"
+          echo "DEMO actor: $GITHUB_ACTOR"
